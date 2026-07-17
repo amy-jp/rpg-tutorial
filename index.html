@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Courier of the Last Shrine</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #12131a; }
+      body { display: grid; place-items: center; font-family: system-ui, sans-serif; }
+      #game canvas { image-rendering: pixelated; }
+      #status {
+        position: fixed; top: 10px; left: 10px; z-index: 10;
+        font: 12px/1.4 ui-monospace, monospace; color: #9fb3c8;
+        background: rgba(0,0,0,.55); padding: 6px 9px; border-radius: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="status">booting…</div>
+    <div id="game"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
